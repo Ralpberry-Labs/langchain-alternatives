@@ -1,0 +1,8 @@
+{
+  "name": "support-agent-vercel-ai-sdk",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "tsx agent.ts" },
+  "dependencies": { "ai": "^7.0.0", "@ai-sdk/anthropic": "latest", "zod": "latest" },
+  "devDependencies": { "tsx": "latest" }
+}

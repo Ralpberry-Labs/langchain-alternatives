@@ -1,0 +1,6 @@
+title: "LangChain Alternatives: AI Agent Frameworks Compared, with the Same Agent Built in 15 Frameworks"
+description: "LangChain alternatives: AI agent frameworks compared with the same tool-calling agent built in 15 frameworks: LangGraph, OpenAI Agents SDK, Claude Agent SDK, CrewAI, PydanticAI, Google ADK, Microsoft Agent Framework, smolagents, LlamaIndex, Agno, Strands, DSPy, Vercel AI SDK, Mastra."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
